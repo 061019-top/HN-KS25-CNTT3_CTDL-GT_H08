@@ -6,7 +6,7 @@
 - **Link repository:** https://github.com/061019-top/HN-KS25-CNTT3_CTDL-GT_H08
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
-
+https://share.gemini.google/jGVGHmv5ZiJB
 ## 4.6. Đơn giặt rời hàng chờ
 
 > Chấm trực tiếp trên file cleanpro/hang_doi.py (phương thức roi_hang).
