@@ -34,9 +34,9 @@
 
 > Chấm trực tiếp trên file cleanpro/lich_nhan.py.
 
-- [ ] hoan_tac đẩy thao tác vào _lam_lai
-- [ ] lam_lai
-- [ ] dat_nhan, huy_nhan xoá hết các thao tác chờ làm lại
+- [x] hoan_tac đẩy thao tác vào _lam_lai
+- [x] lam_lai
+- [x] dat_nhan, huy_nhan xoá hết các thao tác chờ làm lại
 
 ## 4.5. Đệ quy
 
